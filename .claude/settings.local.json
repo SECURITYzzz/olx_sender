@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import ast; [ast.parse\\(open\\(f, encoding='utf-8'\\).read\\(\\)\\) for f in ['main.py', 'olx_sender.py', 'config.py', 'utils.py']]; print\\('OK'\\)\")",
+      "Bash(./venv/Scripts/python.exe -c \"import main; print\\('imports OK'\\)\")"
+    ]
+  }
+}

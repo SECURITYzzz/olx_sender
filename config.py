@@ -1,0 +1,30 @@
+SETTINGS_RELATIVE_PATH = "settings/settings.json"
+
+OLX_AD_DOMAIN = "https://www.olx.pt"
+OLX_AUTH_URL = "https://login.olx.pt/oauth2/authorize"
+OLX_TOKEN_URL = "https://pt.login.olx.com/oauth2/token"
+OLX_APOLLO_TOKEN_URL = "https://api.chat.olx.pt/api/apollo/token"
+OLX_CONVERSATIONS_URL = "https://api.chat.olx.pt/api/conversations"
+OLX_CALLBACK_URL = "https://www.olx.pt/d/callback/"
+
+REQUEST_TIMEOUT_SECONDS = 60
+MAX_REQUEST_RETRIES = 5
+RETRY_BASE_DELAY_SECONDS = 2
+RATE_LIMIT_DELAY_SECONDS = 5
+RATE_LIMIT_MAX_DELAY_SECONDS = 30
+
+DEFAULT_MESSAGES_PER_ACCOUNT = 10
+
+UI_WINDOW_TITLE = "OLX Sender"
+UI_BG_COLOR = "#f0f0f0"
+UI_ACCENT_COLOR = "#3498db"
+UI_TEXT_COLOR = "#2c3e50"
+UI_FONT_FAMILY = "Segoe UI"
+UI_FONT_SIZE_NORMAL = 9
+UI_FONT_SIZE_TITLE = 10
+UI_PADDING_LARGE = 20
+UI_PADDING_MEDIUM = 15
+UI_PADDING_SMALL = 10
+UI_TEXT_HEIGHT = 8
+UI_TEXT_WIDTH = 45
+UI_ENTRY_WIDTH = 14
